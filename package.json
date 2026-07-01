@@ -1,0 +1,51 @@
+{
+  "name": "@furlpay/elements",
+  "version": "0.1.0",
+  "description": "Embeddable Furlpay UI widgets — secure checkout & card credential display",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./src/index.tsx"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.3"
+  },
+  "homepage": "https://github.com/FurlPay/furlpay-elements#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FurlPay/furlpay-elements.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FurlPay/furlpay-elements/issues"
+  },
+  "author": "Furlpay <hello@furlpay.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "furlpay",
+    "react",
+    "checkout",
+    "payments",
+    "stablecoin",
+    "components",
+    "embeddable"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  }
+}
