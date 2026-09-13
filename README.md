@@ -4,7 +4,6 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 [![npm](https://img.shields.io/npm/v/%40furlpay%2Felements)](https://www.npmjs.com/package/@furlpay/elements)
-[![CI](https://github.com/FurlPay/furlpay-elements/actions/workflows/ci.yml/badge.svg)](https://github.com/FurlPay/furlpay-elements/actions)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 Embeddable React components for [Furlpay](https://furlpay.com) stablecoin checkout and secure card display. The sensitive surfaces (card PAN/CVV) render inside a Furlpay-hosted iframe, so raw card data never enters your DOM — the same isolation model as Stripe Elements.
