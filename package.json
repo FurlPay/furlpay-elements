@@ -6,7 +6,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
-    ".": "./src/index.tsx"
+    ".": "./dist/index.js"
   },
   "peerDependencies": {
     "react": ">=18"
@@ -46,6 +46,7 @@
   ],
   "scripts": {
     "build": "tsc",
+    "test": "npm run build && npm pack --dry-run --ignore-scripts --json | node test/package.cjs",
     "prepublishOnly": "npm run build"
   }
 }
